@@ -1,63 +1,74 @@
-Rahul Mishra
+# Rahul Mishra
 
-B.Tech CSE (Cyber Security) | Aspiring Security Engineer
+### B.Tech CSE (Cyber Security) | Aspiring Security Engineer
 
-I'm a first-year Computer Science and Engineering student specializing in Cyber Security at IIMT University, Greater Noida. I enjoy learning by building practical projects and strengthening my foundations in programming, networking, and software development.
+I'm a first-year B.Tech Computer Science and Engineering student specializing in Cyber Security at **IIMT University, Greater Noida (2026–2030)**.
 
-About Me
+I'm interested in understanding how software, networks, and security systems work. I enjoy learning through practical development, experimenting with technologies, and building projects that help me strengthen my technical skills.
 
-- 🎓 B.Tech CSE — Cyber Security, 2026–2030
-- 💻 Currently learning C, Python, web development, and SQL
+## About Me
+
+- 🎓 B.Tech CSE — Cyber Security, IIMT University (2026–2030)
+- 💻 Learning C, Python, JavaScript, and SQL
 - 🔐 Exploring cybersecurity fundamentals and computer networking
-- 🛠️ Building hands-on projects to improve my development skills
-- 🎯 Interested in internships, open-source contributions, and collaborative projects
+- 🛠️ Building practical projects across cybersecurity, Android development, and productivity tools
+- 🤝 Interested in genuine internships, open-source contributions, and collaborative projects
 
-Tech Stack
+## Technical Skills
 
-Languages: C, Python, JavaScript, SQL
-Web Development: HTML, CSS
-Tools: Git, GitHub, VS Code
-Database: MySQL fundamentals
-Cybersecurity: Networking concepts, security fundamentals, password security
+| Category | Technologies / Knowledge |
+|---|---|
+| Programming | C, Python, JavaScript |
+| Web Development | HTML, CSS, JavaScript |
+| Database | MySQL, SQL fundamentals |
+| Tools | Git, GitHub, VS Code |
+| Cybersecurity | Security fundamentals, networking, password security |
+| Development | Basic Android development, software development |
 
-Projects
+## Featured Projects
 
-🛡️ "Sentinel-X" (https://github.com/coder-r4hxl/Sentinel-X)
+### 🛡️ PhisGuard
+**Cybersecurity Awareness & Phishing Education**
 
-A cybersecurity-focused project exploring security intelligence, monitoring, and related security concepts.
+A cybersecurity learning platform focused on phishing awareness, suspicious URL identification, and understanding common online threats.
 
-Focus: Cybersecurity · Software Development
+**Focus:** Cybersecurity · Phishing Awareness · Web Development
 
-💻 CyberDesk
+[View Repository](https://github.com/rcryptx/PhisGuard-rcryptx-)
 
-A C-language console application built to practise programming fundamentals and problem-solving.
+### 📱 Pingoo
+**Android Application**
 
-Features include:
+An Android project focused on travel and location-related utility features, built with a modern Android development approach.
 
-- Calculator
-- Text analyzer
-- Password-strength checker
-- Number converter
-- Input validation
+**Focus:** Android Development · Kotlin · Jetpack Compose
 
-Technologies: C · GCC
+### 📝 LectureNotes.ai
+**Lecture Notes & Study Productivity**
 
-CyberDesk is currently a learning project. Repository link to be added when published.
+A project focused on making lecture notes and study-related workflows more organized and productive.
 
-Currently Learning
+**Focus:** Productivity · Software Development · Education Technology
+
+### More Projects
+
+These are just three highlights from my development portfolio. I have more projects covering different areas of software development and cybersecurity.
+
+## Currently Learning
 
 - C programming and problem-solving
-- Python programming
+- Python programming and automation
 - Computer networks and operating systems
-- Web development fundamentals
-- Cybersecurity concepts and best practices
+- Web development and database fundamentals
+- Cybersecurity concepts and practical security tools
+- Software testing, Git workflows, and secure development practices
 
-Connect With Me
+## Connect With Me
 
-- GitHub: "coder-r4hxl" (https://github.com/coder-r4hxl)
-- LinkedIn: "Rahul Mishra" (https://www.linkedin.com/in/rahul-mishra-186b61293/)
-- Portfolio: Coming soon
+- **GitHub:** [rcryptx](https://github.com/rcryptx)
+- **LinkedIn:** [Rahul Mishra](https://www.linkedin.com/in/rahul-mishra-186b61293/)
+- **Portfolio:** Coming soon
 
 ---
 
-Learning by building. Growing through consistency.
+*Learning by building. Growing through consistency.*
